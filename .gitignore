@@ -1,0 +1,9 @@
+# Só a página e as imagens usadas vão para o repositório público
+/*
+!/.gitignore
+!/index.html
+!/imagens/
+/imagens/linkedin-capa.jpg
+/imagens/linkedin-logo-datacamp.jpg
+/imagens/linkedin-logo-fiap.jpg
+/imagens/linkedin-logo-udemy.jpg
